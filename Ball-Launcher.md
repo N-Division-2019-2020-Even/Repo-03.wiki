@@ -5,6 +5,9 @@
 Decathlon Hubli is introducing a new gaming arena for novice players. It needs automatic ball
 launching machines for various ball-games.
 ### Introduction
+
+ Table Tennis can be classified as a major sport worldwide, with millions of participants, major tournaments and many other things that make a sport truly a class of its own. The sport of table tennis played in Olympic since 1988 (“Table Tennis”, 2011) and since then many advancement in terms of self training machines occurred. Table tennis launcher is recently manufactured for self-training purpose which provides automatic shooting of ping pong ball for professionals to improve their skills.  Table tennis sports having multiple types of strokes to be mastered such as push, block, kill and counter drive (Ivan, Roberto, and Franco, 2010) where each of this strokes means a lot when returning the ball to the opponent. The strokes anyhow can be defined in terms of winning, transitional and losing (Ivan, Rocco and Franco, 2011). In February 2000, the ball size becomes another factor that came into consideration to improve the rally game by reducing the ball speed (Takeuchi, Kobayashi, Hiruta and Yuza, n.d.). 40mm diameter ball is then adopted to be the official ball in all table tennis sport worldwide. The ball experiences projectile motion when being hit or launched. During projectile motion, the ball is considered to have both vertical and horizontal component of velocity (“Projectile motion”, n.d.) which explains the distance and height the ball covers.  In the upcoming trend, table tennis ball launcher brings together an expensive price tag. Other than that, currently available table tennis machines in market also having less shooting modes. Training with multi-ball concept with the aid of table tennis machine can be very effective (Dinesh and Rajath, 2013). Besides, manually operated table tennis machines does not reflects current trend of technology that makes currently available machines dull. Nevertheless, certain cheap table tennis machines provide poor stability and lack of functionabilities.
+
 1. What kind of information source are to be searched?
 * Google websites.
 * you tube.
@@ -37,10 +40,66 @@ launching machines for various ball-games.
 |3|||
 |4|||
 
+### PRINCIPLE -
+The majority of tennis ball launcher machines on
+the market operate using counter-rotating wheels.
+When the machine is turned on an electric fan
+draws in outside air which is then pushed into the
+canister. To protect the fan motor from debris the
+air passes through a slab of foam as well as a
+screen barrier. An electric motor powered hopper
+is used to channel balls into the landing area.
+During this process the wheels squeeze the balls
+and put them under intense pressure, thus forcing
+them into a circular tube which leads to a small
+opening. This soft, rubbery circular area is called a
+detent. When the ball is lodged in the detent it
+creates an airtight seal at the end of the tube.
+Simultaneously, a plastic flap falls over the
+entrance which causes pressure to mount.
+
+
+## Construction.
+### Step 1:- List of Items Required
+1.	12V Geared motor 45-60 RPM
+2.	6V DC motor 13000 RPM
+3.	Small rubber wheel that fits the 6V DC motor. I used a wheel from an old tape player.
+4.	PVC Pipe through which a ping pong ball will just fit
+5.	Wires
+6.	9 to 12 V Battery pack
+7.	Suitable container
+8.	Hot glue gun
+9.	Card Board
+
+
+### Step 2:-Frame building 
+      * Build the frame after all the parts are prepared. 
 
 
 
 
+
+
+
+## Refrences
+
+ Dinesh. J, Rajath. K. A. 2013. A study on quantizing high level table tennis for robot training in India. The 13th ITTF Sport Science Congress. 
+ 
+Işık M. F., Coşkun I. 2010. .Servo Control Education Tool for Industrial Applications. Retrieved from http://www.ee.ktu.lt/journal/2010/10/36_ISSN_13921215_Servo%20Control %20Education%20Tool%20for%20Industrial%20Applicat ions.pdf. 
+ 
+Ivan M. L., Roberto L., Franco M. 2010. Footwork in Relationship with Strokes and Efficacy during the 29th Olympic Games Table Tennis Final. Retrieved from http://www.ittf.com/ittf_science/sscenter/int_journal6/tabl e_tennis.pdf. pp. 60-63. 
+ 
+Ivan M. L., Rocco D. M., Franco M. 2011. Performance indicators in table tennis: a review of the literature. Retrieved from http://www.ittf.com/ittf_science/SSCenter/docs/1647%20Malagoli.pdf. 
+ 
+Kamijima K., Ushiyama Y., Yu Z. H., Fei Y., Izuka S. 2010. The examination for evaluating skills during therally 
+of the Table Tennis game. Retrieved from http://www.ittf.com/ittf_science/sscenter/int_journal6/docs /_127.pdf. 
+ 
+Projectile motion. (n.d.). Retrieved August 23, 2014. From http://www.topendsports.com/biomechanics/projectilemotion.htm. 
+ 
+Table tennis. 2011. Retrieved August 19, 2014, from http://www.olympic.org/Assets/OSC%20Section/pdf/QR_ sports_summer/Sports_Olympiques_tennis_de_table_eng. pdf.  
+ 
+Takeuchi T., Kobayashi Y., Hiruta S., Yuza N. (n.d.). The effect of the 40mm diameter ball on table tennis rallies by elite player. Retrieved from http://www.ittf.com/ittf_science/SSCenter/docs/20020002 6%20-%20Takeechi%20-%20effect.pdf. 
+View 
 
 
 
