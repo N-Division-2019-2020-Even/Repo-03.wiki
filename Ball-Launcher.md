@@ -31,12 +31,11 @@ launching machines for various ball-games.
 
 
 |Sl.No|Components used|Mechanism Identified|
-|---|----|---|----|
-|1|
-|2|
-|3|
-|4|
-|5|
+|----|-----|-------|
+| 1 |||
+|2| ||
+|3|||
+|4|||
 
 
 
