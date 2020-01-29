@@ -96,6 +96,45 @@ Cut a disk out of plastic or hard cardboard as shown and fix it to the geared mo
 Use some cardboard to make a base structure for the whole assembly. The pipe should be angled slightly towards the ground.
 Once everything's ready, connect the motors to the battery pack. Drop some ping pong balls in the container and watch them shoot out.
 
+## OBSERVATION:
+Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+Local market place includes:
+
+•	Exploration Lab
+
+•	Tweaklabs
+
+•	Elekzones
+
+•	Electronics
+
+Online market place includes:
+
+•	Amazon
+
+•	Flipkart 
+
+## Citation.
+
+1)https://www.mobile01.com/topicdetail
+
+2) https://www.reddit.com/user/Supermatrix76
+
+3) https://www.instructables.com/id/Table-tennis-ball-machine/
+
+4) https://amzn.to/2PRqTVY
+
+5) https://drive.google.com/file/d/1LMKC
+
+6)https://amzn.to/2keC27T
+
+7)https://youtu.be/P9z6sgdF_k
+
+8) https://youtu.be/KtgIEEPZxLo
+
+
+
+
 
     
 
