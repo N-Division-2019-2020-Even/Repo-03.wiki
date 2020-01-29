@@ -33,12 +33,12 @@ launching machines for various ball-games.
 ![](https://wiki.aalto.fi/download/attachments/79042856/ping_pong_cannon_render_and_pic.png?version=1&modificationDate=1368726040000&api=v2)
 
 
-|Sl.No|Components used|Mechanism Identified|
-|----|-----|-------|
-| 1 |||
-|2| ||
-|3|||
-|4|||
+|Sl.No|Components used|Mechanism Principle Identified|Links|
+|----|-----|-------|--|
+| 1 ||||
+|2| |||
+|3||||
+|4||||
 
 ### PRINCIPLE -
 The majority of tennis ball launcher machines on
@@ -72,8 +72,32 @@ entrance which causes pressure to mount.
 9.	Card Board
 
 
-### Step 2:-Frame building 
-      * Build the frame after all the parts are prepared. 
+### Step 2:-Fit the Pipe to the Containers Base.
+
+Cut a hole in the containers base and one end of the PVC pipe so that they fit together. The holes need to be wide enough to let a single ping pong ball fall freely into the pipe. I used my soldering iron to cut out the holes (messy and unhealthy but did the job). Use hot glue to hold the pipe and base together.
+
+### Step 3: Fit the Geared Motor.
+
+Make a hole in the center of the container and fix the geared motor.
+
+### Step 4: Fix the Small Dc Motor
+
+Make another hole in the PVC pipe for the rubber wheel and fix the 6V DC motor as shown. The wheel should enter the hole just enough to brush the ball when it falls through the pipe. Use a generous amount of hot glue to hold the motor securely.
+
+For now I have connected the two motors in parallel using the wires.
+
+### Step 5: Attach a Disc to the Geared Motor.
+
+Cut a disk out of plastic or hard cardboard as shown and fix it to the geared motor. When the geared motor is switched on, the groove in the disk will pick a ball and dump it into the base hole (watch the video). For now, I used hot glue to fix the disk to the motor shaft. This will actually form a weak joint and might come loose in the future. So I might have to make a proper disk later.
+
+### Step 6: Prepare a Mounting Structure
+
+
+Use some cardboard to make a base structure for the whole assembly. The pipe should be angled slightly towards the ground.
+Once everything's ready, connect the motors to the battery pack. Drop some ping pong balls in the container and watch them shoot out.
+
+
+    
 
 
 
