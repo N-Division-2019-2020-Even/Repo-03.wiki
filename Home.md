@@ -6,7 +6,7 @@ Team No:3
 
 |Sl.No|Name|Depratment| USN|
 |----|-----|-------|---|
-| 1 |Vishwanath|Cs|01FE19BCS015|
-|2| Adnan|Ec|01FE19BEC252|
-|3|Prajwal|Ec|01FE19BEC250|
-|4|Yogesh|Ec|01FE19BEC273|
+| 1 |Vishwanath|CS|01FE19BCS015|
+|2| Adnan|EC|01FE19BEC252|
+|3|Prajwal|EC|01FE19BEC250|
+|4|Yogesh|EC|01FE19BEC273|
